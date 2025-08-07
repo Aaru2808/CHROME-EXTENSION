@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Weekly Productivity Report</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 700px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .chart-container {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+    .columns {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+    .column {
+      flex: 1;
+      background: #f0f0f0;
+      border-radius: 6px;
+      padding: 10px;
+    }
+    .column h3 {
+      text-align: center;
+      margin-top: 0;
+    }
+    #neutral {
+      background: #f0f0f0;
+      border-radius: 6px;
+      padding: 10px;
+    }
+    .site-entry {
+      padding: 4px;
+      border-bottom: 1px solid #ddd;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Weekly Productivity Report</h2>
+
+    <div class="chart-container">
+      <canvas id="pieChart" width="300" height="300"></canvas>
+    </div>
+
+    <div class="columns">
+      <div class="column">
+        <h3>Productive</h3>
+        <div id="productive"></div>
+      </div>
+      <div class="column">
+        <h3>Unproductive</h3>
+        <div id="unproductive"></div>
+      </div>
+    </div>
+
+    <h3>Neutral</h3>
+    <div id="neutral"></div>
+  </div>
+
+  
+  <script src="chart.min.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>
